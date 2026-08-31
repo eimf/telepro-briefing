@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telepro WMS — Interactive Briefing</title>
+  <meta name="description"
+    content="An interactive briefing for Telepro WMS, a barcode-driven warehouse inventory management system." />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Telepro WMS — Interactive Briefing" />
+  <meta property="og:description"
+    content="Barcode-driven warehouse inventory management: receive, locate, dispatch, and never lose track of aging stock." />
+  <meta property="og:site_name" content="Telepro WMS" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Fixed top bar -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#hero" aria-label="Telepro WMS home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">Telepro<span class="brand-accent">WMS</span></span>
+    </a>
+    <nav class="section-nav" aria-label="Section navigation">
+      <a href="#problem" data-nav="problem">Problem</a>
+      <a href="#solution" data-nav="solution">Solution</a>
+      <a href="#features" data-nav="features">Features</a>
+      <a href="#architecture" data-nav="architecture">Tech</a>
+      <a href="#usecases" data-nav="usecases">Use cases</a>
+      <a href="#roadmap" data-nav="roadmap">Roadmap</a>
+    </nav>
+    <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false" title="Toggle animations">
+      <span class="motion-toggle-dot" aria-hidden="true"></span>
+      <span class="motion-toggle-label">Motion</span>
+    </button>
+  </header>
+
+  <!-- Section dot navigation -->
+  <nav class="dot-nav" id="dotNav" aria-label="Jump to section">
+    <a href="#hero" data-dot="hero" aria-label="Hero"><span></span></a>
+    <a href="#problem" data-dot="problem" aria-label="Problem"><span></span></a>
+    <a href="#solution" data-dot="solution" aria-label="Solution"><span></span></a>
+    <a href="#features" data-dot="features" aria-label="Features"><span></span></a>
+    <a href="#architecture" data-dot="architecture" aria-label="Architecture"><span></span></a>
+    <a href="#usecases" data-dot="usecases" aria-label="Use cases"><span></span></a>
+    <a href="#roadmap" data-dot="roadmap" aria-label="Roadmap"><span></span></a>
+    <a href="#cta" data-dot="cta" aria-label="Get started"><span></span></a>
+  </nav>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="section hero" id="hero" data-section="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow" data-anim="fade-up">Warehouse Inventory Management</p>
+        <h1 class="hero-title" data-splittext>Telepro WMS</h1>
+        <p class="hero-tagline"><span class="typewriter" id="heroTypewriter"
+            data-typewriter="Scan it in. Find it fast. Ship it out."></span><span class="cursor"
+            aria-hidden="true">▊</span></p>
+        <p class="hero-sub" data-anim="fade-up">A barcode-driven system to receive, locate, and dispatch stock &mdash;
+          and never lose track of aging inventory.</p>
+        <div class="hero-cta" data-anim="fade-up">
+          <a class="btn btn-primary" href="#problem">See the story</a>
+          <a class="btn btn-ghost" href="#cta">Get started</a>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#problem" aria-label="Scroll to next section">
+        <span class="scroll-arrow" aria-hidden="true"></span>
+        <span class="scroll-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- 2. PROBLEM -->
+    <section class="section problem" id="problem" data-section="problem">
+      <div class="section-inner two-col">
+        <div class="col-text">
+          <p class="eyebrow" data-anim="fade-up">The problem</p>
+          <h2 class="section-title" data-anim="fade-up">Where did that item go?</h2>
+          <p class="lead" data-anim="fade-up">
+            Warehouses running on paper, spreadsheets, or a decade-old system all
+            hit the same wall: nobody knows exactly where things are, and stock
+            quietly ages into a write-off.
+          </p>
+        </div>
+        <ul class="pain-points" aria-label="Pain points">
+          <li class="pain" data-anim="slide-left">
+            <span class="pain-icon">🔍</span>
+            <div><strong>Lost items.</strong> Finding stock means walking the floor.</div>
+          </li>
+          <li class="pain" data-anim="slide-left">
+            <span class="pain-icon">🕰️</span>
+            <div><strong>Dead stock.</strong> Old inventory piles up unnoticed until it's worthless.</div>
+          </li>
+          <li class="pain" data-anim="slide-left">
+            <span class="pain-icon">📦</span>
+            <div><strong>Mixed goods.</strong> Damaged items get resold by mistake.</div>
+          </li>
+          <li class="pain" data-anim="slide-left">
+            <span class="pain-icon">🧾</span>
+            <div><strong>No record.</strong> No reliable trail of who moved what, when.</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. SOLUTION -->
+    <section class="section solution" id="solution" data-section="solution">
+      <div class="section-inner">
+        <p class="eyebrow center" data-anim="fade-up">The solution</p>
+        <h2 class="section-title center" data-anim="fade-up">A barcode-first workflow, learnable in minutes</h2>
+        <div class="flow" aria-label="Workflow steps">
+          <div class="flow-step" data-anim="pop"><span class="flow-num">1</span><span
+              class="flow-label">Receive</span><span class="flow-desc">Auto-generate a barcode &amp; print a
+              label</span></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-step" data-anim="pop"><span class="flow-num">2</span><span
+              class="flow-label">Assign</span><span class="flow-desc">Put it in a bin like A1-3</span></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-step" data-anim="pop"><span class="flow-num">3</span><span
+              class="flow-label">Locate</span><span class="flow-desc">Search &amp; light it up on the map</span></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-step" data-anim="pop"><span class="flow-num">4</span><span
+              class="flow-label">Dispatch</span><span class="flow-desc">Stage to a job &amp; ship out</span></div>
+        </div>
+        <div class="code-card" data-anim="fade-up">
+          <div class="code-head"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span
+              class="code-file">POST /api/items/receive</span></div>
+          <pre class="code-body"><code>{
+  "description": "3/4\" Copper Pipe",
+  "quantityEa": 40,
+  "length": 10,
+  "lengthUnit": "FT"
+}
+<span class="code-comment">// → barcode ITM-100011 auto-generated, status IN_BIN,
+//   RECEIVE movement logged for the audit trail</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURES -->
+    <section class="section features" id="features" data-section="features">
+      <div class="section-inner">
+        <p class="eyebrow center" data-anim="fade-up">Key features</p>
+        <h2 class="section-title center" data-anim="fade-up">Everything here is real and working</h2>
+        <div class="feature-grid" id="featureGrid">
+          <!-- feature cards injected by interactions.js, with fallback below -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ARCHITECTURE & TECH STACK -->
+    <section class="section architecture" id="architecture" data-section="architecture">
+      <div class="section-inner">
+        <p class="eyebrow center" data-anim="fade-up">Architecture &amp; stack</p>
+        <h2 class="section-title center" data-anim="fade-up">Three tiers, one contract</h2>
+        <div class="arch-diagram" aria-label="System architecture diagram">
+          <svg viewBox="0 0 720 300" role="img" aria-label="Client to API to database">
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7"
+                orient="auto-start-reverse">
+                <path d="M0,0 L10,5 L0,10 z" fill="#93c5fd"></path>
+              </marker>
+            </defs>
+            <!-- connecting lines (animated stroke) -->
+            <path class="arch-line" d="M360,92 L360,128" stroke="#93c5fd" stroke-width="2" fill="none"
+              marker-end="url(#arrow)"></path>
+            <path class="arch-line" d="M360,196 L360,232" stroke="#93c5fd" stroke-width="2" fill="none"
+              marker-end="url(#arrow)"></path>
+            <!-- Client -->
+            <g class="arch-node" data-doc="architecture">
+              <rect x="200" y="24" width="320" height="68" rx="14"></rect>
+              <text x="360" y="52" class="arch-title">Web · React 18 SPA</text>
+              <text x="360" y="74" class="arch-sub">RTK Query · Tailwind · jsbarcode · ZXing</text>
+            </g>
+            <!-- API -->
+            <g class="arch-node" data-doc="api-reference">
+              <rect x="200" y="128" width="320" height="68" rx="14"></rect>
+              <text x="360" y="156" class="arch-title">API · NestJS + Prisma</text>
+              <text x="360" y="178" class="arch-sub">/api · JWT guard · ValidationPipe</text>
+            </g>
+            <!-- DB -->
+            <g class="arch-node" data-doc="database-schema">
+              <rect x="200" y="232" width="320" height="60" rx="14"></rect>
+              <text x="360" y="262" class="arch-title">PostgreSQL</text>
+              <text x="360" y="282" class="arch-sub">User · Zone · Bin · Item · Job · Movement</text>
+            </g>
+          </svg>
+          <p class="arch-hint">Tap a layer to open its docs.</p>
+        </div>
+        <div class="stack-badges" id="stackBadges" aria-label="Technology stack"></div>
+        <div class="metrics" aria-label="Key numbers">
+          <div class="metric"><span class="counter" data-count-to="6">0</span><span class="metric-label">data
+              models</span></div>
+          <div class="metric"><span class="counter" data-count-to="7">0</span><span class="metric-label">API
+              modules</span></div>
+          <div class="metric"><span class="counter" data-count-to="90">0</span><span class="metric-label">days →
+              yellow</span></div>
+          <div class="metric"><span class="counter" data-count-to="180">0</span><span class="metric-label">days →
+              red</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. USE CASES -->
+    <section class="section usecases" id="usecases" data-section="usecases">
+      <div class="section-inner">
+        <p class="eyebrow center" data-anim="fade-up">Use cases</p>
+        <h2 class="section-title center" data-anim="fade-up">A day on the warehouse floor</h2>
+        <div class="case-grid">
+          <article class="case-card" data-anim="fade-up">
+            <span class="case-tag">Receiving</span>
+            <h3>Delivery in, labeled in a minute</h3>
+            <p>A pallet arrives, gets a barcode and printed label, and is shelved into bin A1-3 &mdash; scannable and
+              locatable straight away.</p>
+          </article>
+          <article class="case-card" data-anim="fade-up">
+            <span class="case-tag">Locating</span>
+            <h3>Search &amp; light up the map</h3>
+            <p>Search an item and its bin pulses on the Alpha&ndash;Echo floor plan. Tap the bin to confirm the count.
+              No floor-walking.</p>
+          </article>
+          <article class="case-card" data-anim="fade-up">
+            <span class="case-tag">Dispatch</span>
+            <h3>Stage a job, ship it out</h3>
+            <p>Scan items to staging, close out &amp; dispatch. Stock leaves active inventory and the outbound counter
+              ticks up.</p>
+          </article>
+          <article class="case-card" data-anim="fade-up">
+            <span class="case-tag">Damaged</span>
+            <h3>Quarantine broken stock</h3>
+            <p>Scan an item into the damaged bin. It drops out of normal stock and lands in a review list for a
+              sell/repurpose call.</p>
+          </article>
+        </div>
+        <blockquote class="pull-quote" data-anim="fade-up">
+          &ldquo;Turns <em>somewhere in the warehouse</em> into <em>that exact bin</em>.&rdquo;
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 7. ROADMAP -->
+    <section class="section roadmap" id="roadmap" data-section="roadmap">
+      <div class="section-inner">
+        <p class="eyebrow center" data-anim="fade-up">Roadmap</p>
+        <h2 class="section-title center" data-anim="fade-up">Shipped today, scaling tomorrow</h2>
+        <ol class="timeline" id="timeline">
+          <li class="milestone current" data-anim="slide-left">
+            <span class="milestone-dot" aria-hidden="true"></span>
+            <div class="milestone-body">
+              <span class="milestone-phase">Now · MVP</span>
+              <h3>Barcode flow, aging, map, damaged bin</h3>
+              <p>Receive → assign → locate → dispatch, live aging (90/180 days), multi-user auth, and a full movement
+                audit trail.</p>
+            </div>
+          </li>
+          <li class="milestone" data-anim="slide-left">
+            <span class="milestone-dot" aria-hidden="true"></span>
+            <div class="milestone-body">
+              <span class="milestone-phase">Phase 1</span>
+              <h3>Harden the MVP</h3>
+              <p>Role-gated admin actions, persisted bin management, rate limiting, structured logging, baseline
+                benchmarks.</p>
+            </div>
+          </li>
+          <li class="milestone" data-anim="slide-left">
+            <span class="milestone-dot" aria-hidden="true"></span>
+            <div class="milestone-body">
+              <span class="milestone-phase">Phase 2</span>
+              <h3>Scale &amp; integrate</h3>
+              <p>Multi-warehouse, legacy-system sync, handheld scanner profiles, concurrency-safe code generation.</p>
+            </div>
+          </li>
+          <li class="milestone" data-anim="slide-left">
+            <span class="milestone-dot" aria-hidden="true"></span>
+            <div class="milestone-body">
+              <span class="milestone-phase">Phase 3</span>
+              <h3>Insight &amp; automation</h3>
+              <p>Movement reporting, outbound webhooks, aging automation, pre-aggregated dashboards.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8. CTA -->
+    <section class="section cta" id="cta" data-section="cta">
+      <div class="cta-bg" aria-hidden="true">
+        <div class="wave"></div>
+        <div class="wave wave-2"></div>
+      </div>
+      <div class="section-inner center">
+        <h2 class="cta-title" data-anim="fade-up">Ready to walk the floor?</h2>
+        <p class="lead center" data-anim="fade-up">Explore the docs or open the running demo.</p>
+        <div class="cta-buttons" data-anim="fade-up">
+          <button class="btn btn-primary" data-doc="getting-started" data-layer="non-technical">Getting started</button>
+          <button class="btn btn-ghost" data-doc="architecture" data-layer="technical">Read the architecture</button>
+          <a class="btn btn-ghost" href="content/README.md">All documentation</a>
+        </div>
+        <div class="proof" data-anim="fade-up">
+          <span class="proof-item"><strong>admin@telepro.demo</strong> · demo1234</span>
+          <span class="proof-item"><strong>worker@telepro.demo</strong> · demo1234</span>
+        </div>
+      </div>
+      <footer class="footer">
+        <span class="footer-brand">Telepro<span class="brand-accent">WMS</span></span>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#hero">Top</a>
+          <a href="content/technical/api-reference.md">API</a>
+          <a href="content/technical/database-schema.md">Schema</a>
+          <a href="content/non-technical/faq.md">FAQ</a>
+        </nav>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Doc modal -->
+  <div class="modal" id="docModal" role="dialog" aria-modal="true" aria-labelledby="docModalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <header class="modal-head">
+        <h3 id="docModalTitle">Documentation</h3>
+        <button class="modal-close" id="docModalClose" type="button" aria-label="Close">✕</button>
+      </header>
+      <div class="modal-body markdown-body" id="docModalBody">
+        <p class="modal-loading">Loading…</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Libraries -->
+  <script src="lib/anime.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+
+  <!-- App scripts -->
+  <script src="js/content-loader.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
