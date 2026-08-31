@@ -6,120 +6,121 @@
 
 /* Tablet and below */
 @media (max-width: 900px) {
-  .section-nav {
-    display: none;
-  }
+    .section-nav {
+        display: none;
+    }
 
-  .two-col {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
+    .two-col {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
 
-  .feature-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
-  .metrics {
-    grid-template-columns: repeat(2, 1fr);
-  }
+    .metrics {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
-  .flow-arrow {
-    transform: rotate(90deg);
-  }
+    .flow-arrow {
+        transform: rotate(90deg);
+    }
 }
 
 /* Phones */
 @media (max-width: 620px) {
-  .section {
-    padding: 88px 18px 64px;
-    min-height: auto;
-  }
+    .section {
+        padding: 88px 18px 64px;
+        min-height: auto;
+    }
 
-  .hero {
-    min-height: 100vh;
-  }
+    .hero {
+        min-height: 100vh;
+    }
 
-  .dot-nav {
-    right: 8px;
-    gap: 10px;
-  }
+    .dot-nav {
+        right: 8px;
+        gap: 10px;
+    }
 
-  .dot-nav a span {
-    width: 8px;
-    height: 8px;
-  }
+    .dot-nav a span {
+        width: 8px;
+        height: 8px;
+    }
 
-  .feature-grid,
-  .case-grid {
-    grid-template-columns: 1fr;
-  }
+    .feature-grid,
+    .case-grid,
+    .doc-cards {
+        grid-template-columns: 1fr;
+    }
 
-  .flow {
-    flex-direction: column;
-    align-items: stretch;
-  }
+    .flow {
+        flex-direction: column;
+        align-items: stretch;
+    }
 
-  .flow-step {
-    max-width: none;
-  }
+    .flow-step {
+        max-width: none;
+    }
 
-  .flow-arrow {
-    transform: rotate(90deg);
-    padding: 2px 0;
-  }
+    .flow-arrow {
+        transform: rotate(90deg);
+        padding: 2px 0;
+    }
 
-  .hero-cta,
-  .cta-buttons {
-    flex-direction: column;
-  }
+    .hero-cta,
+    .cta-buttons {
+        flex-direction: column;
+    }
 
-  .hero-cta .btn,
-  .cta-buttons .btn {
-    width: 100%;
-  }
+    .hero-cta .btn,
+    .cta-buttons .btn {
+        width: 100%;
+    }
 
-  .proof {
-    flex-direction: column;
-    gap: 8px;
-  }
+    .proof {
+        flex-direction: column;
+        gap: 8px;
+    }
 
-  .footer {
-    flex-direction: column;
-    align-items: flex-start;
-  }
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 
-  .modal-body {
-    padding: 18px 18px;
-  }
+    .modal-body {
+        padding: 18px 18px;
+    }
 
-  .topbar {
-    height: 56px;
-    padding: 0 16px;
-  }
+    .topbar {
+        height: 56px;
+        padding: 0 16px;
+    }
 
-  .motion-toggle-label {
-    display: none;
-  }
+    .motion-toggle-label {
+        display: none;
+    }
 }
 
 /* Short viewports — let tall sections scroll rather than clip */
 @media (max-height: 680px) {
-  .section {
-    min-height: auto;
-    padding-top: 96px;
-    padding-bottom: 64px;
-  }
+    .section {
+        min-height: auto;
+        padding-top: 96px;
+        padding-bottom: 64px;
+    }
 
-  .scroll-indicator {
-    display: none;
-  }
+    .scroll-indicator {
+        display: none;
+    }
 }
 
 /* Fine pointer + hover: keep the richer hover states.
    Coarse pointers (touch) get tap-friendly defaults already. */
 @media (hover: none) {
-  .feature-more {
-    opacity: 1;
-    transform: none;
-  }
+    .feature-more {
+        opacity: 1;
+        transform: none;
+    }
 }
