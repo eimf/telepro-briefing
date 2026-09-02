@@ -32,7 +32,7 @@
         {
             icon: "🧰",
             title: "Jobs: stage & dispatch",
-            desc: "Scan items to staging, then close out & dispatch — stock leaves inventory automatically.",
+            desc: "Scan items to staging, unstage mistakes, then close out & dispatch — stock leaves inventory automatically.",
             doc: "api-reference",
         },
         {

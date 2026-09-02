@@ -176,6 +176,21 @@ dispatched`, `No item with that barcode`, `Damaged items cannot be scanned
 out`, `Item has already been dispatched`, `Item is already staged for a job`,
 `No staging bin configured`.
 
+### `POST /jobs/:id/unstage`
+
+Auth required. Removes a staged item from the job and returns it to its original
+bin. Recovers the bin from the item's latest `STAGE` movement, sets the item
+back to `IN_BIN` (clearing `jobId`), and logs an `ASSIGN` movement. If no staged
+items remain, the job reverts `STAGING → OPEN`.
+
+Request: `{ "barcode": "ITM-100001" }`.
+
+Response `200`: the updated `JobDetail`.
+
+Errors (all `400` unless noted): `Job not found` (`404`), `Job is already
+dispatched; items cannot be unstaged`, `No item with that barcode`, `Item is
+not staged for this job`, `Cannot determine the item's original bin`.
+
 ### `POST /jobs/:id/dispatch`
 
 Auth required. Closes out the job: every staged item becomes `DISPATCHED` (bin
@@ -186,6 +201,18 @@ Response `200`: the updated `JobDetail`.
 
 Errors: `404 Job not found`; `400 Job is already dispatched`; `400 No staged
 items to dispatch`.
+
+### `DELETE /jobs/:id`
+
+Auth required. Deletes an `OPEN` or `STAGING` job. Any staged items are first
+returned to their original bins (`IN_BIN`); movement history is preserved by
+detaching its `jobId` rather than deleting the rows. `DISPATCHED` jobs cannot be
+deleted — they are kept as an outbound audit record.
+
+Response `200`: `{ "id": "…" }`.
+
+Errors: `404 Job not found`; `400 Dispatched jobs cannot be deleted (kept as an
+outbound record)`; `400 Cannot determine original bin for item …`.
 
 ## Warehouse layout
 

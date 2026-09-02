@@ -74,9 +74,9 @@ Each domain is a NestJS module registered in `app.module.ts`:
   `@Roles()` decorator + `RolesGuard` for role gating.
 - **ItemsModule** (`items/`) — receive, search (paginated), assign to bin,
   mark damaged, list damaged. Owns the aging-aware search query.
-- **JobsModule** (`jobs/`) — create jobs, scan items to staging, dispatch
-  (close-out), and job detail. All state changes run inside a Prisma
-  transaction and log a `Movement`.
+- **JobsModule** (`jobs/`) — create jobs, scan items to staging, unstage
+  (return to bin), dispatch (close-out), delete, and job detail. All state
+  changes run inside a Prisma transaction and log a `Movement`.
 - **BinsModule** (`bins/`) — exposes the warehouse `layout` (zones → bins with
   item counts) that drives the map.
 - **BarcodeModule** (`barcode/`) — generates the next unique item/bin code

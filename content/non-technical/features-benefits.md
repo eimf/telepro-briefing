@@ -31,7 +31,8 @@ app stays light.
 
 **What:** An SVG floor plan of zones Alpha–Echo. Search an item and its bin
 lights up and pulses; tap any bin to see what's in it. Colors show bin type
-(normal, staging, damaged).
+(normal, staging, damaged). Bins wrap onto multiple rows, so a zone with many
+bins stays fully visible without clipping.
 
 **Benefit:** Turns "it's in the warehouse somewhere" into "it's in that exact
 bin" — no floor-walking to locate stock.
@@ -47,7 +48,10 @@ current.
 ## 🧰 Jobs: stage & dispatch
 
 **What:** Create a job, scan items into a staging area, then close out and
-dispatch. Dispatched items leave active inventory automatically.
+dispatch. Dispatched items leave active inventory automatically. Staged items
+can be removed back to their bins if picked by mistake, and unshipped jobs can
+be deleted (staged items are returned automatically); dispatched jobs are kept
+as an outbound record.
 
 **Benefit:** Clean, repeatable outbound picking with accurate stock counts and a
 recorded outcome.
